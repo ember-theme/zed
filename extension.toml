@@ -1,8 +1,8 @@
-id = "ember"
+id = "ember-themes"
 name = "Ember"
-version = "0.1.0"
+version = "1.0.0"
 authors = ["ember-theme <jesuschapman@openlat.dev>"]
-description = "Warm graphite themes — Ember, Ember Soft, Ember Light and Ember Lighter"
+description = "Official theme of embertheme.com — Warm graphite themes: Ember, Ember Soft, Ember Light and Ember Lighter"
 homepage = "https://embertheme.com"
 repository = "https://github.com/ember-theme/zed"
 schema_version = 1
